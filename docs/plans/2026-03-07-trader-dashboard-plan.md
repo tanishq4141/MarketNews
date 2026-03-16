@@ -18,14 +18,14 @@
 **Step 1: Install recharts and react-resizable-panels**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine/frontend
+cd MarketNews/frontend
 npm install recharts react-resizable-panels
 ```
 
 **Step 2: Verify installation**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine/frontend
+cd MarketNews/frontend
 node -e "require('recharts'); console.log('recharts OK')"
 node -e "require('react-resizable-panels'); console.log('panels OK')"
 ```
@@ -34,7 +34,7 @@ Expected: Both print OK
 **Step 3: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/package.json frontend/package-lock.json
 git commit -m "chore: add recharts and react-resizable-panels dependencies"
 ```
@@ -144,7 +144,7 @@ Expected: JSON with sentiment_counts, category_counts, velocity array, total_ite
 **Step 5: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add backend/src/services/storage.ts backend/src/routes/stats.ts backend/src/index.ts
 git commit -m "feat: add /api/stats endpoint for dashboard charts"
 ```
@@ -380,7 +380,7 @@ curl -s http://localhost:3001/api/market/quote/RELIANCE | python3 -m json.tool
 **Step 4: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add backend/src/routes/market.ts backend/src/index.ts
 git commit -m "feat: add market data proxy endpoints (indices, quote, status)"
 ```
@@ -480,7 +480,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "PaisaMachine - Trader Dashboard",
+  title: "MarketNews - Trader Dashboard",
   description: "Ultra-low latency stock news aggregation & trading dashboard",
 };
 
@@ -508,14 +508,14 @@ export default function RootLayout({
 **Step 3: Verify frontend compiles**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine/frontend && npm run build 2>&1 | tail -5
+cd MarketNews/frontend && npm run build 2>&1 | tail -5
 ```
 Expected: Build succeeds
 
 **Step 4: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/globals.css frontend/app/layout.tsx
 git commit -m "feat: update theme to dark green trading dashboard style"
 ```
@@ -824,7 +824,7 @@ export function createSSEConnection(
 **Step 5: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/lib/
 git commit -m "feat: add shared types, panel routing, sound alerts, and API helpers"
 ```
@@ -883,7 +883,7 @@ export function Header({
       {/* Left: Logo + Market Status */}
       <div className="flex items-center gap-4">
         <h1 className="text-base font-bold text-[#10b981] tracking-wider">
-          PAISAMACHINE
+          MARKETNEWS
         </h1>
         <div className="flex items-center gap-1.5">
           <span
@@ -945,7 +945,7 @@ export function Header({
 **Step 2: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/components/Header.tsx
 git commit -m "feat: add dashboard Header with index tickers and market status"
 ```
@@ -1023,7 +1023,7 @@ export function HighImpactStrip({ items }: HighImpactStripProps) {
 **Step 2: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/components/HighImpactStrip.tsx
 git commit -m "feat: add HighImpactStrip with auto-scrolling alerts"
 ```
@@ -1221,7 +1221,7 @@ export function NewsVelocity({ stats }: NewsVelocityProps) {
 **Step 3: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/components/SentimentDonut.tsx frontend/app/components/NewsVelocity.tsx
 git commit -m "feat: add SentimentDonut and NewsVelocity chart components"
 ```
@@ -1362,7 +1362,7 @@ export function NewsPanelCard({
 **Step 2: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/components/NewsPanelCard.tsx
 git commit -m "feat: add reusable NewsPanelCard for dashboard feed panels"
 ```
@@ -1538,7 +1538,7 @@ export function WatchlistPanel({
 **Step 2: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/components/WatchlistPanel.tsx
 git commit -m "feat: add WatchlistPanel with live quotes and related news"
 ```
@@ -1666,7 +1666,7 @@ export function RecentFilings({ items }: RecentFilingsProps) {
 **Step 2: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/components/RecentFilings.tsx
 git commit -m "feat: add RecentFilings table component"
 ```
@@ -1907,14 +1907,14 @@ export default function Dashboard() {
 **Step 2: Verify the frontend compiles and renders**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine/frontend && npm run dev
+cd MarketNews/frontend && npm run dev
 ```
 Open http://localhost:3000 in browser — should see the full dashboard layout.
 
 **Step 3: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add frontend/app/page.tsx
 git commit -m "feat: wire up full trader dashboard with all panels, charts, and SSE"
 ```
@@ -1932,21 +1932,21 @@ git commit -m "feat: wire up full trader dashboard with all panels, charts, and 
 **Step 1: Remove old components**
 
 ```bash
-rm /Users/sauhardgupta/internship/paisaMachine/frontend/app/components/NewsFeed.tsx
-rm /Users/sauhardgupta/internship/paisaMachine/frontend/app/components/NewsItem.tsx
-rm /Users/sauhardgupta/internship/paisaMachine/frontend/app/components/Filters.tsx
+rm MarketNews/frontend/app/components/NewsFeed.tsx
+rm MarketNews/frontend/app/components/NewsItem.tsx
+rm MarketNews/frontend/app/components/Filters.tsx
 ```
 
 **Step 2: Verify frontend still builds**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine/frontend && npm run build 2>&1 | tail -5
+cd MarketNews/frontend && npm run build 2>&1 | tail -5
 ```
 
 **Step 3: Commit**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 git add -A
 git commit -m "chore: remove old single-feed components replaced by dashboard"
 ```

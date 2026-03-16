@@ -1,4 +1,4 @@
-# PaisaMachine Trader Dashboard — Design Document
+# MarketNews Trader Dashboard — Design Document
 
 ## Goal
 
@@ -115,7 +115,7 @@ Cached for 60 seconds.
 ```
 Dashboard (page.tsx)
   Header
-    Logo + "PaisaMachine"
+    Logo + "MarketNews"
     NavTabs (Dashboard / Watchlist / Alerts)
     MarketStatus (open/closed badge)
     IndexTickers (NIFTY, SENSEX, BANKNIFTY live prices)

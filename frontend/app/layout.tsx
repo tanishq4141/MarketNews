@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "PaisaMachine - Trader Dashboard",
+  title: "MarketNews - Trader Dashboard",
   description: "Ultra-low latency stock news aggregation & trading dashboard",
 };
 

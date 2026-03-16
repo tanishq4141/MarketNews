@@ -25,7 +25,7 @@ const PORT = Number(process.env.PORT) || 3001;
 const MAX_CONCURRENT_LLM = 10;
 
 // Initialize services
-const storage = new StorageService("paisamachine.db");
+const storage = new StorageService("marketnews.db");
 const dedup = new DedupService(process.env.REDIS_URL);
 const llm = new LLMService(process.env.ANTHROPIC_API_KEY!);
 const broadcast = new BroadcastService();
@@ -159,7 +159,7 @@ const screenerFetcher = new ScreenerFetcher(processItem);
 screenerFetcher.start();
 
 app.listen(PORT, () => {
-  console.log(`PaisaMachine backend running on port ${PORT} (${MAX_CONCURRENT_LLM} concurrent LLM workers)`);
+  console.log(`MarketNews backend running on port ${PORT} (${MAX_CONCURRENT_LLM} concurrent LLM workers)`);
 });
 
 // Graceful shutdown with timeout

@@ -1,4 +1,4 @@
-# PaisaMachine — Ultra-Low Latency Stock News Terminal
+# MarketNews — Ultra-Low Latency Stock News Terminal
 
 ## Design Document
 
@@ -173,7 +173,7 @@ Dark terminal-style UI. Next.js + Tailwind CSS. Monospace font.
 ## 6. Project Structure
 
 ```
-paisaMachine/
+MarketNews/
 ├── docker-compose.yml
 ├── backend/
 │   ├── package.json

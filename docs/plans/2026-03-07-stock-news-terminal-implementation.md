@@ -1,4 +1,4 @@
-# PaisaMachine Implementation Plan
+# MarketNews Implementation Plan
 
 > **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
 
@@ -272,7 +272,7 @@ export interface NewsFilters {
 export class StorageService {
   private db: Database.Database;
 
-  constructor(dbPath: string = "paisamachine.db") {
+  constructor(dbPath: string = "marketnews.db") {
     this.db = new Database(dbPath);
     this.db.pragma("journal_mode = WAL");
     this.init();
@@ -975,7 +975,7 @@ import { createSSERouter } from "./routes/sse.js";
 const PORT = Number(process.env.PORT) || 3001;
 
 // Initialize services
-const storage = new StorageService("paisamachine.db");
+const storage = new StorageService("marketnews.db");
 const dedup = new DedupService(process.env.REDIS_URL);
 const llm = new LLMService(process.env.ANTHROPIC_API_KEY!);
 const broadcast = new BroadcastService();
@@ -996,7 +996,7 @@ app.get("/api/health", (_req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`PaisaMachine backend running on port ${PORT}`);
+  console.log(`MarketNews backend running on port ${PORT}`);
 });
 
 // Graceful shutdown
@@ -1137,7 +1137,7 @@ git commit -m "feat: add ticker reference data refresh utility"
 **Step 1: Scaffold Next.js project**
 
 ```bash
-cd /Users/sauhardgupta/internship/paisaMachine
+cd MarketNews
 npx create-next-app@latest frontend --typescript --tailwind --app --no-eslint --no-src-dir --import-alias "@/*"
 ```
 
@@ -1494,7 +1494,7 @@ export function NewsFeed() {
       {/* Header */}
       <div className="flex items-center justify-between px-4 py-2 bg-gray-950 border-b border-gray-800">
         <h1 className="text-sm font-bold text-gray-100">
-          PaisaMachine &mdash; Stock News Terminal
+          MarketNews &mdash; Stock News Terminal
         </h1>
         <div className="flex items-center gap-2 text-xs">
           <span className="text-gray-500">{filteredItems.length} items</span>
@@ -1560,7 +1560,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "PaisaMachine \u2014 Stock News Terminal",
+  title: "MarketNews \u2014 Stock News Terminal",
   description: "Ultra-low latency stock news aggregation terminal",
 };
 

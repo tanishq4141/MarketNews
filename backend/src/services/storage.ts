@@ -34,7 +34,7 @@ export interface NewsFilters {
 export class StorageService {
   private db: Database.Database;
 
-  constructor(dbPath: string = "paisamachine.db") {
+  constructor(dbPath: string = "marketnews.db") {
     this.db = new Database(dbPath);
     this.db.pragma("journal_mode = WAL");
     this.init();

@@ -131,7 +131,7 @@ export function Header({
     <header className="flex items-center justify-between px-4 py-2 bg-[#0d1117] border-b border-[#1b2b1b]">
       <div className="flex items-center gap-4">
         <h1 className="text-base font-bold text-[#10b981] tracking-wider">
-          PAISAMACHINE
+          MARKETNEWS
         </h1>
         <div className="flex items-center gap-1.5">
           <span

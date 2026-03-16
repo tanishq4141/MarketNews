@@ -1,4 +1,4 @@
-# PaisaMachine
+# MarketNews
 
 Real-time Indian stock market news aggregation terminal with AI-powered classification. Pulls from 10+ sources, processes through Claude Haiku for sentiment/ticker/category tagging, and displays in a multi-panel trading dashboard with live updates.
 
@@ -51,8 +51,8 @@ Real-time Indian stock market news aggregation terminal with AI-powered classifi
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Sauhard74/paisaMachine.git
-cd paisaMachine
+git clone https://github.com/tanishq4141/MarketNews.git
+cd MarketNews
 
 cd backend && npm install
 cd ../frontend && npm install
@@ -155,7 +155,7 @@ Open **http://localhost:3000**
 ## Project Structure
 
 ```
-paisaMachine/
+MarketNews/
 ├── backend/
 │   ├── src/
 │   │   ├── index.ts              # Express app, LLM queue, fetcher orchestration
